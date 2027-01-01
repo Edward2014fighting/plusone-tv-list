@@ -88,7 +88,6 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN 阿语" group-title="特色",CGTN 阿语
 https://0472.org/hls/cgtna.m3u8
-
 #EXTINF:-1 tvg-name="NHK World Japan" group-title="特色",NHK World Japan
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
