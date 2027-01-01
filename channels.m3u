@@ -88,8 +88,11 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN 阿语" group-title="特色",CGTN 阿语
 https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 tvg-name="NHK World Japan" group-title="特色",NHK World Japan
-https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-name="TRT World" group-title="特色",TRT World
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
+https://tv-trtworld.medya.trt.com.tr/master_480.m3u8
+https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
+https://tv-trtworld.medya.trt.com.tr/master_360.m3u8
+#EXTINF:-1 tvg-name="阿里郎电视台" group-title="特色",阿里郎电视台(韩国)
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CGNTV 中文台" group-title="特色",CGNTV 中文台(韩国)
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
