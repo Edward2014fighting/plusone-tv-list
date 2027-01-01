@@ -114,3 +114,13 @@ https://rt-glb.rttv.com/live/rtnews/playlist_1600Kb.m3u8
 #EXTINF:-1 tvg-name="RT 纪录(英语)" group-title="俄罗斯",RT 纪录(英语)
 https://rt-rtd.rttv.com/live/rtdoc/playlist_800Kb.m3u8
 https://rt-rtd.rttv.com/live/rtdoc/playlist_1600Kb.m3u8
+
+# ===== 电影（中文电影台，hrtv 网关） =====
+#EXTINF:-1 tvg-name="纬来电影" group-title="电影",纬来电影
+https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+#EXTINF:-1 tvg-name="东森洋片" group-title="电影",东森洋片
+https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+#EXTINF:-1 tvg-name="东森电影" group-title="电影",东森电影
+https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+#EXTINF:-1 tvg-name="天映经典" group-title="电影",天映经典
+https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
