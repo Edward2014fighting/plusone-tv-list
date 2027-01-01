@@ -106,3 +106,29 @@ https://tv-trtworld.medya.trt.com.tr/master_360.m3u8
 #EXTINF:-1 tvg-name="阿里郎电视台" group-title="特色",阿里郎电视台(韩国)
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b1256000_sleng.m3u8
+
+# ===== HBO 系列（巴西 HBO 线路，SD 低码率优先 + HD 备用） =====
+#EXTINF:-1 tvg-name="HBO" group-title="HBO",HBO
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39184.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18053.m3u8
+#EXTINF:-1 tvg-name="HBO 2" group-title="HBO",HBO 2
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39185.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18047.m3u8
+#EXTINF:-1 tvg-name="HBO Signature" group-title="HBO",HBO Signature
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39190.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18065.m3u8
+#EXTINF:-1 tvg-name="HBO Xtreme" group-title="HBO",HBO Xtreme
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39191.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18068.m3u8
+#EXTINF:-1 tvg-name="HBO Pop" group-title="HBO",HBO Pop
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39189.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18062.m3u8
+#EXTINF:-1 tvg-name="HBO Mundi" group-title="HBO",HBO Mundi
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39187.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18056.m3u8
+#EXTINF:-1 tvg-name="HBO Family" group-title="HBO",HBO Family
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39186.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18050.m3u8
+#EXTINF:-1 tvg-name="HBO Plus" group-title="HBO",HBO Plus
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/39188.m3u8
+http://celoricdn.online:80/live/Lucas1234/Lucas1234/18059.m3u8
