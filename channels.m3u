@@ -93,6 +93,8 @@ https://tv-trtworld.medya.trt.com.tr/master_480.m3u8
 https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
 https://tv-trtworld.medya.trt.com.tr/master_360.m3u8
 #EXTINF:-1 tvg-name="阿里郎电视台" group-title="特色",阿里郎电视台(韩国)
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b1256000_sleng.m3u8
 #EXTINF:-1 tvg-name="CGNTV 中文台" group-title="特色",CGNTV 中文台(韩国)
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_4.m3u8
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN_3.m3u8
