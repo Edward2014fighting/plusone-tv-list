@@ -200,6 +200,24 @@ def main():
 
     if changed and not no_push:
         print('\nGitHub:', git_push())
+
+    # 检查电视端三条更新通道的可达性
+    report.append('')
+    report.append('[更新通道检查] 电视拉取清单的链路状态：')
+    routes = [
+        ('ghproxy代理(主路)', 'https://ghproxy.net/https://raw.githubusercontent.com/' + REPO + '/main/channels.m3u'),
+        ('raw直连(备路)', 'https://raw.githubusercontent.com/' + REPO + '/main/channels.m3u'),
+        ('jsdelivr(备路)', 'https://cdn.jsdelivr.net/gh/Edward2014fighting/plusone-tv-list@main/channels.m3u'),
+    ]
+    for name, u in routes:
+        try:
+            t0 = time.time()
+            resp = fetch(u, 12)
+            n = len(resp.read(200000))
+            report.append(f'  {name}: ✅ 可达 {round(time.time()-t0,1)}s / {round(n/1024,1)}KB')
+        except Exception as e:
+            report.append(f'  {name}: ❌ 不可达 ({str(e)[:40]})')
+
     print('\n报告已写入', REPORT)
 
 
