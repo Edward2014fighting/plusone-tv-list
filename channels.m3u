@@ -89,6 +89,8 @@ https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 #EXTINF:-1 tvg-name="TVB 翡翠台" group-title="港澳台",TVB 翡翠台
 http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-name="星空卫视" group-title="港澳台",星空卫视
+http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CGTN 英语" group-title="特色",CGTN 英语
 https://0472.org/hls/cgtn.m3u8
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
@@ -106,6 +108,14 @@ https://tv-trtworld.medya.trt.com.tr/master_360.m3u8
 #EXTINF:-1 tvg-name="阿里郎电视台" group-title="特色",阿里郎电视台(韩国)
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b1256000_sleng.m3u8
+
+# ===== 俄罗斯（英语频道，官方源直连固定低码率子清单） =====
+#EXTINF:-1 tvg-name="RT 英语新闻" group-title="俄罗斯",RT 英语新闻
+https://rt-glb.rttv.com/live/rtnews/playlist_800Kb.m3u8
+https://rt-glb.rttv.com/live/rtnews/playlist_1600Kb.m3u8
+#EXTINF:-1 tvg-name="RT 纪录(英语)" group-title="俄罗斯",RT 纪录(英语)
+https://rt-rtd.rttv.com/live/rtdoc/playlist_800Kb.m3u8
+https://rt-rtd.rttv.com/live/rtdoc/playlist_1600Kb.m3u8
 
 # ===== HBO 系列（巴西 HBO 线路，SD 低码率优先 + HD 备用） =====
 #EXTINF:-1 tvg-name="HBO" group-title="HBO",HBO
