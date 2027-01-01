@@ -76,5 +76,15 @@ http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台",凤凰资讯
 https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+#EXTINF:-1 tvg-name="TVB 翡翠台" group-title="港澳台",TVB 翡翠台
+http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-name="CGTN 英语" group-title="特色",CGTN 英语
+https://0472.org/hls/cgtn.m3u8
+https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 tvg-name="CGTN 纪录" group-title="特色",CGTN 纪录
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+#EXTINF:-1 tvg-name="CGTN 西语" group-title="特色",CGTN 西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 tvg-name="CGTN 阿语" group-title="特色",CGTN 阿语
+https://0472.org/hls/cgtna.m3u8
