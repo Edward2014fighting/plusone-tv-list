@@ -132,3 +132,8 @@ http://celoricdn.online:80/live/Lucas1234/Lucas1234/18050.m3u8
 #EXTINF:-1 tvg-name="HBO Plus" group-title="HBO",HBO Plus
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/39188.m3u8
 http://celoricdn.online:80/live/Lucas1234/Lucas1234/18059.m3u8
+#EXTINF:-1 tvg-name="HBO (英文)" group-title="HBO",HBO (英文)
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476974.m3u8
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709078.m3u8
+#EXTINF:-1 tvg-name="HBO Hits (英文)" group-title="HBO",HBO Hits (英文)
+http://50.7.38.210:8072/hbohits_twn/playlist.m3u8
