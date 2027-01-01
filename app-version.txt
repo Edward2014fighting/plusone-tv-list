@@ -1,3 +1,3 @@
-20
-1.0.20
-https://cdn.jsdelivr.net/gh/Edward2014fighting/plusone-tv-list@main/PlusOneTV-v1.0.20.apk
+22
+1.0.22
+https://cdn.jsdelivr.net/gh/Edward2014fighting/plusone-tv-list@main/PlusOneTV-v1.0.22.apk
