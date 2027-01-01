@@ -1,4 +1,4 @@
-26
-1.0.26
-https://ghproxy.net/https://raw.githubusercontent.com/Edward2014fighting/plusone-tv-list/main/PlusOneTV-v1.0.26.apk
-https://cdn.jsdelivr.net/gh/Edward2014fighting/plusone-tv-list@main/PlusOneTV-v1.0.26.apk
+28
+1.0.28
+https://ghproxy.net/https://raw.githubusercontent.com/Edward2014fighting/plusone-tv-list/main/PlusOneTV-v1.0.28.apk
+https://cdn.jsdelivr.net/gh/Edward2014fighting/plusone-tv-list@main/PlusOneTV-v1.0.28.apk
